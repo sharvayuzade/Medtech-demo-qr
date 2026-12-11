@@ -52,12 +52,16 @@ export default function App() {
 
           <dl className="meta">
             <div>
-              <dt>Bed</dt>
-              <dd>{s.bed}</dd>
+              <dt>Bed no</dt>
+              <dd className="meta-big">{s.bed}</dd>
             </div>
             <div>
-              <dt>Ward</dt>
-              <dd>{s.ward}</dd>
+              <dt>Ward no</dt>
+              <dd className="meta-big">{s.ward}</dd>
+            </div>
+            <div className="dabba">
+              <dt>Dabba no</dt>
+              <dd className="meta-dabba">{s.dabbaNumber}</dd>
             </div>
             <div className="dx">
               <dt>Diagnosis</dt>
