@@ -1,0 +1,186 @@
+:root {
+  --warm-ivory: #f6f0e6;
+  --clinical-teal: #0e8f86;
+  --soft-mint: #e5f3ef;
+  --muted-gold: #c4a35a;
+  --ink: #0a2f2c;
+  --ink-muted: #4a635f;
+  --ink-faint: #6d827d;
+  --line: rgba(10, 47, 44, 0.12);
+  --shadow: 0 16px 40px rgba(10, 47, 44, 0.1);
+  --radius: 16px;
+  --font-display: 'Outfit', 'Manrope', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(900px 480px at 0% 0%, rgba(14, 143, 134, 0.1), transparent 55%),
+    radial-gradient(700px 400px at 100% 100%, rgba(196, 163, 90, 0.1), transparent 50%),
+    linear-gradient(168deg, var(--warm-ivory) 0%, #faf6ef 48%, var(--soft-mint) 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem clamp(1rem, 3vw, 1.75rem);
+  background: rgba(246, 240, 230, 0.92);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(10px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand-mark {
+  width: 36px;
+  height: 36px;
+}
+
+.brand-mark svg {
+  width: 100%;
+  height: 100%;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.brand-name span {
+  color: var(--clinical-teal);
+}
+
+.brand-tagline {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.main {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.panel {
+  width: min(100%, 420px);
+  padding: 1.25rem 1.35rem 1.4rem;
+  background: rgba(255, 252, 247, 0.92);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--clinical-teal);
+  font-weight: 700;
+}
+
+.card h1 {
+  margin: 0.2rem 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+  letter-spacing: -0.02em;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem 1rem;
+  margin: 0 0 0.85rem;
+}
+
+.meta .dx {
+  grid-column: 1 / -1;
+}
+
+.meta dt {
+  margin: 0;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.meta dd {
+  margin: 0.12rem 0 0;
+  font-weight: 700;
+}
+
+.sheet-meta {
+  margin: 0 0 0.9rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.portion-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.portion-table th {
+  text-align: left;
+  padding: 0.4rem 0.35rem 0.5rem 0;
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  border-bottom: 1px solid var(--line);
+}
+
+.portion-table td {
+  padding: 0.5rem 0.35rem 0.5rem 0;
+  border-bottom: 1px solid rgba(10, 47, 44, 0.06);
+  vertical-align: top;
+}
+
+.portion-table tr:last-child td {
+  border-bottom: none;
+}
+
+.muted {
+  color: var(--ink-faint);
+}
